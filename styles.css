@@ -198,34 +198,63 @@ h3 { font-size: 1.3rem; }
 }
 .phone img { width: 100%; height: 100%; object-fit: cover; border-radius: calc(2.4rem - 8px); background: var(--tint); }
 
-.hero-stage { position: relative; display: grid; place-items: center; padding: clamp(1.5rem, 3vw, 2.25rem) 0; }
+.hero-stage { position: relative; display: grid; place-items: center; padding: clamp(1.75rem, 3.5vw, 2.5rem) 0; }
 .stage-panel {
   position: absolute; inset: 0 3%; border-radius: 44px;
   background: linear-gradient(160deg, var(--primary-soft) 0%, var(--pink-soft) 100%);
   border: 1px solid var(--line);
 }
-.phone-main { position: relative; z-index: 2; width: clamp(220px, 26vw, 276px); }
 
-.float {
-  position: absolute; z-index: 3; display: inline-flex; align-items: center; gap: .4rem;
-  padding: .45rem .9rem; border-radius: 999px; font-weight: 700; font-size: .95rem;
-  background: var(--surface); box-shadow: var(--shadow-md); white-space: nowrap;
+/* Hero 3D Fan Deck */
+.fan-stage {
+  position: relative; z-index: 2; width: 100%;
+  min-height: clamp(410px, 48vw, 520px);
+  display: flex; align-items: center; justify-content: center;
+  perspective: 1400px; transform-style: preserve-3d;
 }
-.float-1 { left: 4%; top: 16%; color: var(--logic-ink); }
-.float-2 { right: 4%; top: 46%; color: var(--trap-ink); }
-.float-3 { left: 6%; bottom: 14%; color: var(--hook-ink); }
-.float svg { flex: 0 0 auto; }
+.fan-shadow {
+  position: absolute; bottom: 10px; left: 50%; width: 200px; height: 20px;
+  transform: translateX(-50%); border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(58, 51, 80, .32) 0%, rgba(58, 51, 80, 0) 72%);
+  filter: blur(8px); pointer-events: none;
+}
+.fan-rig {
+  position: relative; width: clamp(190px, 22vw, 234px); aspect-ratio: 600 / 1299;
+  transform-style: preserve-3d;
+  transform: rotateX(12deg) rotateY(-18deg) rotateZ(4deg);
+  transition: transform .5s cubic-bezier(.22, 1, .36, 1);
+}
+.fan-stage:hover .fan-rig { transform: rotateX(6deg) rotateY(-8deg) rotateZ(1deg); }
+.fan-card {
+  position: absolute; inset: 0; padding: 7px; border-radius: 2.15rem;
+  background: linear-gradient(155deg, #473b66, #17121f);
+  box-shadow: 0 14px 26px -12px rgba(42, 30, 82, .4), inset 0 1px 1px rgba(255, 255, 255, .25);
+  transition: transform .55s cubic-bezier(.22, 1, .36, 1);
+}
+.fan-card img { width: 100%; height: 100%; object-fit: cover; border-radius: calc(2.15rem - 7px); background: var(--tint); }
+.fan-card.f-back { transform: translate3d(-56px, 16px, -60px) rotateZ(-8deg); opacity: .88; }
+.fan-card.f-mid { transform: translate3d(58px, 22px, -30px) rotateZ(8deg); opacity: .92; }
+.fan-card.f-front { transform: translate3d(0, 0, 42px); }
+.fan-stage:hover .fan-card.f-back { transform: translate3d(-84px, 10px, -40px) rotateZ(-12deg); }
+.fan-stage:hover .fan-card.f-mid { transform: translate3d(84px, 16px, -15px) rotateZ(12deg); }
+.fan-stage:hover .fan-card.f-front { transform: translate3d(0, -6px, 68px); }
+
 @media (prefers-reduced-motion: no-preference) {
-  .float-1 { animation: bob 6s ease-in-out infinite; }
-  .float-2 { animation: bob 7s ease-in-out -2s infinite; }
-  .float-3 { animation: bob 6.5s ease-in-out -4s infinite; }
+  .fan-rig { animation: fanFloat 7s ease-in-out infinite; }
+  .fan-shadow { animation: fanShadow 7s ease-in-out infinite; }
 }
-@keyframes bob { 50% { translate: 0 -8px; } }
+@keyframes fanFloat {
+  0%, 100% { transform: rotateX(12deg) rotateY(-18deg) rotateZ(4deg) translateY(0); }
+  50% { transform: rotateX(8deg) rotateY(-12deg) rotateZ(2deg) translateY(-9px); }
+}
+@keyframes fanShadow {
+  0%, 100% { transform: translateX(-50%) scale(1); opacity: .85; }
+  50% { transform: translateX(-50%) scale(.86); opacity: .52; }
+}
 @media (max-width: 560px) {
-  .float { font-size: .82rem; padding: .3rem .65rem; }
-  .float-1 { left: 2%; }
-  .float-2 { right: 2%; }
-  .float-3 { left: 2%; }
+  .fan-rig { width: 175px; }
+  .fan-card.f-back { transform: translate3d(-34px, 12px, -55px) rotateZ(-7deg); }
+  .fan-card.f-mid { transform: translate3d(34px, 16px, -28px) rotateZ(7deg); }
 }
 
 /* ---------- Numbers ---------- */
