@@ -491,3 +491,15 @@ html:lang(hi) .layer-label { text-transform: none; letter-spacing: 0; font-size:
   * { animation: none !important; }
   .way:hover, .subj:hover, .btn:hover, .rail-btn:hover { transform: none; }
 }
+
+/* ---------- Join the test page ---------- */
+.t-need { margin-top: .9rem; font-weight: 600; color: var(--ink); background: var(--primary-soft); border-radius: 16px; padding: .8rem 1rem; }
+.tsteps { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.tstep { display: flex; gap: 1rem; align-items: flex-start; border: 1px solid var(--line); border-radius: 24px; padding: 1.25rem; background: var(--bg); }
+.tstep-n { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; background: var(--primary); color: var(--on-primary); font-family: var(--font-head); font-weight: 800; font-size: 1.2rem; }
+.tstep h2 { font-size: 1.3rem; margin: .15rem 0 .35rem; }
+.tstep p { color: var(--ink-2); margin-bottom: .9rem; }
+.tstep .btn { width: 100%; max-width: 22rem; }
+.t-list { list-style: disc; margin: .5rem 0 0; padding-left: 1.3rem; color: var(--ink-2); display: grid; gap: .5rem; }
+.t-note { margin-top: 1rem; font-size: .95rem; color: var(--ink-2); }
+@media (max-width: 520px) { .tstep { flex-direction: column; gap: .6rem; } }

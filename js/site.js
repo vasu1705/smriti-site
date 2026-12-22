@@ -47,9 +47,10 @@
       if (src && img.getAttribute('src') !== src) img.setAttribute('src', src);
     });
 
-    var priv = document.body.getAttribute('data-page') === 'privacy';
-    document.title = t(priv ? 'meta.privTitle' : 'meta.title');
-    var desc = t(priv ? 'meta.privDesc' : 'meta.desc');
+    var page = document.body.getAttribute('data-page');
+    var pre = page === 'privacy' ? 'meta.priv' : page === 'test' ? 'meta.test' : 'meta.';
+    document.title = t(pre === 'meta.' ? 'meta.title' : pre + 'Title');
+    var desc = t(pre === 'meta.' ? 'meta.desc' : pre + 'Desc');
     ['meta[name="description"]', 'meta[property="og:description"]'].forEach(function (s) {
       var m = document.querySelector(s);
       if (m) m.setAttribute('content', desc);
