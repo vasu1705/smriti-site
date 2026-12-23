@@ -2,12 +2,12 @@
    HTML keeps the English text as a fallback; site.js swaps in the chosen language. */
 window.SMRITI_I18N = {
   en: {
-    'meta.title': 'Smriti — Five-minute revision for MPPSC & UPSC Prelims',
-    'meta.desc': 'Revise MPPSC and UPSC Prelims with swipe cards, quizzes, timelines and matching. Every answer comes with the logic, the trap and a memory hook. Hindi and English, works offline, free to download.',
+    'meta.title': 'Smriti — MPPSC & UPSC Prelims revision with flashcards and memory hooks',
+    'meta.desc': 'Revise MPPSC and UPSC Prelims in new ways: swipe flashcards, memory hooks, match the pairs and timelines. Every answer comes with the logic and the trap. Hindi and English, works offline.',
     'meta.privTitle': 'Privacy Policy — Smriti by Meva Labs',
     'meta.privDesc': 'How Smriti and this website handle your information: your study data stays on your phone.',
     'meta.testTitle': 'Join the Smriti early-access test — Meva Labs',
-    'meta.testDesc': 'Help test a calm five-minute revision app for MPPSC and UPSC Prelims before it launches on Google Play. Hindi and English. Takes two minutes to join.',
+    'meta.testDesc': 'Help test Smriti before it launches on Google Play: flashcards, memory hooks, match the pairs and timelines for MPPSC and UPSC Prelims. Hindi and English. Takes two minutes to join.',
 
     'nav.features': 'What’s inside',
     'nav.how': 'How it works',
@@ -22,11 +22,11 @@ window.SMRITI_I18N = {
     'nav.skip': 'Skip to content',
 
     'hero.hello': 'Namaste — welcome to Smriti',
-    'hero.title': 'Revise MPPSC & UPSC Prelims in five calm minutes a day.',
-    'hero.sub': 'Swipe through facts, quizzes, timelines and matching pairs. Every answer comes with the logic, the trap to avoid and a memory hook. In Hindi and English, with no internet needed.',
+    'hero.title': 'Revise MPPSC & UPSC Prelims in ways that actually stick.',
+    'hero.sub': 'Swipe flashcards, learn with memory hooks, match the pairs and drag events into a timeline. Every answer comes with the logic and the trap to avoid. In Hindi and English, with no internet needed.',
     'hero.cta': 'Join the early-access test',
     'hero.cta2': 'See how it works',
-    'hero.p1': 'Free to download',
+    'hero.p1': 'Four ways to revise',
     'hero.p2': 'Works offline',
     'hero.p3': 'Hindi + English',
     'hero.chip1': 'The logic',
@@ -38,10 +38,10 @@ window.SMRITI_I18N = {
     'stat.1': 'no internet needed',
     'stat.2b': 'Hindi + English',
     'stat.2': 'everywhere in the app',
-    'stat.3b': '~5 min',
-    'stat.3': 'per 10-card round',
-    'stat.4b': 'Free',
-    'stat.4': 'to start',
+    'stat.3b': 'Quick rounds',
+    'stat.3': 'ten cards at a time',
+    'stat.4b': '4 ways',
+    'stat.4': 'to revise the same fact',
 
     'why.eyebrow': 'Know the why',
     'why.title': 'Not just the answer. The reason behind it.',
@@ -96,8 +96,8 @@ window.SMRITI_I18N = {
     'look.a6': 'Smriti progress screen with a countdown to the exam, a weekly plan and study hours',
 
     'how.eyebrow': 'A revision round',
-    'how.title': 'Ten cards. About five minutes.',
-    'how.sub': 'Small enough to fit between classes, a commute or a cup of chai.',
+    'how.title': 'A revision round, your way.',
+    'how.sub': 'Short rounds that fit between classes, a commute or a cup of chai.',
     'how.1t': 'Pick what to revise',
     'how.1b': 'Choose a subject and a topic, in Hindi or English.',
     'how.2t': 'Swipe, order, match',
@@ -122,7 +122,7 @@ window.SMRITI_I18N = {
     'rem.b3': 'Progress stays on your phone, no account needed',
     'rem.notifApp': 'Smriti · 07:30',
     'rem.notifT': 'Time to revise',
-    'rem.notifB': 'A 10-card round takes about five minutes.',
+    'rem.notifB': 'A short round of ten cards is waiting for you.',
 
     'sub.eyebrow': 'Subjects',
     'sub.title': 'Every subject, one place.',
@@ -152,7 +152,7 @@ window.SMRITI_I18N = {
     'faq.q6': 'Is Smriti an official app?',
     'faq.a6': 'No. Smriti is an independent study tool and is not affiliated with MPPSC, UPSC or any government body.',
 
-    'cta.title': 'Start your next five minutes.',
+    'cta.title': 'Find the way of revising that sticks.',
     'cta.sub': 'Smriti is in early-access testing on Google Play. Join the testers and help shape it.',
     'cta.btn': 'Join the early-access test',
 
@@ -208,12 +208,12 @@ window.SMRITI_I18N = {
   },
 
   hi: {
-    'meta.title': 'स्मृति — MPPSC और UPSC प्रीलिम्स का पाँच मिनट का रिवीजन',
-    'meta.desc': 'स्वाइप कार्ड, क्विज़, कालक्रम और जोड़ियों से MPPSC व UPSC प्रीलिम्स दोहराइए। हर जवाब के साथ तर्क, भ्रम और याद रखने की ट्रिक। हिंदी और English में, बिना इंटरनेट, मुफ़्त डाउनलोड।',
+    'meta.title': 'स्मृति — फ़्लैशकार्ड और याद रखने की ट्रिक से MPPSC और UPSC प्रीलिम्स रिवीजन',
+    'meta.desc': 'MPPSC और UPSC प्रीलिम्स को नए तरीकों से दोहराइए: स्वाइप फ़्लैशकार्ड, याद रखने की ट्रिक, जोड़ी मिलाएँ और समयरेखा। हर जवाब के साथ तर्क और भ्रम। हिंदी और English में, बिना इंटरनेट।',
     'meta.privTitle': 'गोपनीयता नीति — स्मृति | Meva Labs',
     'meta.privDesc': 'स्मृति ऐप और यह वेबसाइट आपकी जानकारी का क्या करती हैं: आपका पढ़ाई का डेटा आपके फ़ोन में ही रहता है।',
     'meta.testTitle': 'स्मृति के शुरुआती टेस्ट में जुड़िए — Meva Labs',
-    'meta.testDesc': 'Google Play पर आने से पहले MPPSC और UPSC प्रीलिम्स की पाँच मिनट वाली रिवीजन ऐप को परखने में मदद कीजिए। हिंदी और English में। जुड़ने में दो मिनट लगते हैं।',
+    'meta.testDesc': 'Google Play पर आने से पहले स्मृति को परखने में मदद कीजिए: MPPSC और UPSC प्रीलिम्स के लिए फ़्लैशकार्ड, याद रखने की ट्रिक, जोड़ी मिलाएँ और समयरेखा। हिंदी और English में। जुड़ने में दो मिनट लगते हैं।',
 
     'nav.features': 'अंदर क्या है',
     'nav.how': 'कैसे काम करता है',
@@ -228,11 +228,11 @@ window.SMRITI_I18N = {
     'nav.skip': 'सीधे सामग्री पर जाएँ',
 
     'hero.hello': 'नमस्ते — स्मृति में आपका स्वागत है',
-    'hero.title': 'रोज़ पाँच मिनट में MPPSC और UPSC प्रीलिम्स का रिवीजन।',
-    'hero.sub': 'तथ्य, क्विज़, कालक्रम और जोड़ियाँ — बस स्वाइप करते जाइए। हर जवाब के साथ तर्क, बचने लायक भ्रम और याद रखने की ट्रिक। हिंदी और English दोनों में, बिना इंटरनेट।',
+    'hero.title': 'MPPSC और UPSC प्रीलिम्स की रिवीजन, ऐसे तरीकों से जो सच में याद रहें।',
+    'hero.sub': 'फ़्लैशकार्ड स्वाइप कीजिए, याद रखने की ट्रिक से सीखिए, जोड़ियाँ मिलाइए और घटनाओं को समयरेखा में क्रम से लगाइए। हर जवाब के साथ तर्क और बचने लायक भ्रम। हिंदी और English दोनों में, बिना इंटरनेट।',
     'hero.cta': 'शुरुआती टेस्ट में जुड़िए',
     'hero.cta2': 'कैसे काम करता है',
-    'hero.p1': 'मुफ़्त डाउनलोड',
+    'hero.p1': 'रिवीजन के चार तरीके',
     'hero.p2': 'बिना इंटरनेट चलता है',
     'hero.p3': 'हिंदी + English',
     'hero.chip1': 'तर्क',
@@ -244,10 +244,10 @@ window.SMRITI_I18N = {
     'stat.1': 'बिना इंटरनेट',
     'stat.2b': 'हिंदी + English',
     'stat.2': 'ऐप में हर जगह',
-    'stat.3b': '~5 मिनट',
-    'stat.3': 'हर 10-कार्ड राउंड में',
-    'stat.4b': 'मुफ़्त',
-    'stat.4': 'शुरू करने के लिए',
+    'stat.3b': 'छोटे राउंड',
+    'stat.3': 'एक बार में दस कार्ड',
+    'stat.4b': '4 तरीके',
+    'stat.4': 'एक ही तथ्य दोहराने के',
 
     'why.eyebrow': 'वजह समझिए',
     'why.title': 'सिर्फ़ जवाब नहीं, उसके पीछे की वजह भी।',
@@ -302,8 +302,8 @@ window.SMRITI_I18N = {
     'look.a6': 'स्मृति की प्रगति स्क्रीन: परीक्षा तक के दिन, साप्ताहिक योजना और पढ़ाई के घंटे',
 
     'how.eyebrow': 'एक रिवीजन राउंड',
-    'how.title': 'दस कार्ड। लगभग पाँच मिनट।',
-    'how.sub': 'इतना छोटा कि क्लास, सफ़र या चाय के बीच भी हो जाए।',
+    'how.title': 'एक रिवीजन राउंड, आपके अपने ढंग से।',
+    'how.sub': 'इतने छोटे राउंड कि क्लास, सफ़र या चाय के बीच भी हो जाएँ।',
     'how.1t': 'क्या दोहराना है, चुनिए',
     'how.1b': 'कोई विषय और उसका टॉपिक चुनिए, हिंदी या English में।',
     'how.2t': 'स्वाइप, क्रम, जोड़ी',
@@ -328,7 +328,7 @@ window.SMRITI_I18N = {
     'rem.b3': 'प्रगति आपके फ़ोन में रहती है, अकाउंट की ज़रूरत नहीं',
     'rem.notifApp': 'स्मृति · 07:30',
     'rem.notifT': 'रिवीज़न का समय',
-    'rem.notifB': '10 कार्ड का एक छोटा राउंड, लगभग 5 मिनट।',
+    'rem.notifB': '10 कार्ड का एक छोटा राउंड आपका इंतज़ार कर रहा है।',
 
     'sub.eyebrow': 'विषय',
     'sub.title': 'हर विषय, एक ही जगह।',
@@ -358,7 +358,7 @@ window.SMRITI_I18N = {
     'faq.q6': 'क्या स्मृति कोई सरकारी ऐप है?',
     'faq.a6': 'नहीं। स्मृति एक स्वतंत्र अध्ययन-साधन है और MPPSC, UPSC या किसी सरकारी संस्था से जुड़ी नहीं है।',
 
-    'cta.title': 'अपने अगले पाँच मिनट शुरू कीजिए।',
+    'cta.title': 'वह तरीक़ा ढूँढिए जो आपको याद रखवाए।',
     'cta.sub': 'स्मृति अभी Google Play पर शुरुआती टेस्ट में है। टेस्टर बनिए और इसे बेहतर बनाने में मदद कीजिए।',
     'cta.btn': 'शुरुआती टेस्ट में जुड़िए',
 
