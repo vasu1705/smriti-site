@@ -6,6 +6,10 @@ Static site, no build step, made for GitHub Pages.
 smriti_site/
 ├── index.html      Home page
 ├── privacy.html    Privacy policy (this URL goes into Play Console)
+├── test.html       Join the early-access test
+├── hi/             GENERATED Hindi pages (run build_hi.py, never edit by hand)
+├── build_hi.py     Generates hi/ from the English pages and js/lang.js
+├── 404.html, robots.txt, sitemap.xml, favicon.ico
 ├── styles.css      All styling (light by default, dark follows the system)
 ├── js/
 │   ├── lang.js     ALL copy, English and Hindi. Edit text here.
@@ -49,3 +53,7 @@ At the DNS provider for `mevalabs.in`, add a CNAME record:
 ## Before publishing
 - Read `privacy.html` once more. It states: no account, no analytics, no ads, data stays on the phone. If any of that changes, update it.
 - The site loads fonts from Google Fonts, and the privacy page says so. If you self-host the fonts later, update section 4.
+
+## Search (SEO)
+- After editing `index.html`, `test.html` or any Hindi text in `js/lang.js`, run `python -X utf8 build_hi.py` and commit `hi/`. The Hindi pages exist so search engines can read Hindi text (JavaScript-only translation is invisible to them).
+- Keep `sitemap.xml` in step when adding a page. Submit it in Google Search Console.

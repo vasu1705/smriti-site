@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://smriti.mevalabs.in/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://smriti.mevalabs.in/test.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://smriti.mevalabs.in/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://smriti.mevalabs.in/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://smriti.mevalabs.in/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://smriti.mevalabs.in/hi/"/>
+  </url>
+  <url>
+    <loc>https://smriti.mevalabs.in/hi/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://smriti.mevalabs.in/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://smriti.mevalabs.in/hi/"/>
+  </url>
+  <url>
+    <loc>https://smriti.mevalabs.in/test.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://smriti.mevalabs.in/test.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://smriti.mevalabs.in/hi/test.html"/>
+  </url>
+  <url>
+    <loc>https://smriti.mevalabs.in/hi/test.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://smriti.mevalabs.in/test.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://smriti.mevalabs.in/hi/test.html"/>
+  </url>
+  <url>
+    <loc>https://smriti.mevalabs.in/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
 </urlset>

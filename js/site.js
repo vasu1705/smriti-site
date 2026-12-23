@@ -20,6 +20,8 @@
   }
 
   function pickLang() {
+    var fixed = document.documentElement.getAttribute('data-fixed-lang');
+    if (fixed === 'en' || fixed === 'hi') return fixed;
     var saved = read();
     if (saved === 'en' || saved === 'hi') return saved;
     var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
@@ -63,7 +65,27 @@
     });
   }
 
+  function hindiPageFor(path) {
+    if (path === '/' || path === '/index.html') return '/hi/';
+    if (path === '/test.html') return '/hi/test.html';
+    return null;
+  }
+
   function setLang(code) {
+    var fixed = document.documentElement.getAttribute('data-fixed-lang');
+    if (fixed && code !== fixed) {
+      // The Hindi pages live under /hi/. Switching to English goes to the matching English page.
+      write(code);
+      var p = location.pathname.replace(/^\/hi\//, '/').replace(/index\.html$/, '');
+      location.href = p || '/';
+      return;
+    }
+    var hiPage = code === 'hi' ? hindiPageFor(location.pathname) : null;
+    if (!fixed && hiPage) {
+      write(code);
+      location.href = hiPage;
+      return;
+    }
     lang = code;
     write(code);
     apply();
