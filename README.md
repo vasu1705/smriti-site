@@ -51,7 +51,7 @@ At the DNS provider for `mevalabs.in`, add a CNAME record:
 | CNAME | smriti | `<github-username>.github.io` |
 
 ## Before publishing
-- Read `privacy.html` once more. It states: no account, no analytics, no ads, data stays on the phone. If any of that changes, update it.
+- Read `privacy.html` once more. It states: progress stays on the phone, no analytics or ads, and what downloads, optional Google sign-in and question reports send. If any of that changes, update it.
 - The site loads fonts from Google Fonts, and the privacy page says so. If you self-host the fonts later, update section 4.
 
 ## Search (SEO)
