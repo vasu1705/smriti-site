@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Join the Smriti early-access test — Meva Labs</title>
   <meta name="description" content="Help test Smriti before it launches on Google Play: flashcards, memory hooks, match the pairs and timelines for MPPSC and UPSC Prelims. Hindi and English. Takes two minutes to join." />
-  <meta name="theme-color" content="#FFF9F6" />
-  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFF9F6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#16141F" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light dark" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Smriti by Meva Labs" />
   <meta property="og:title" content="Join the Smriti early-access test" />
@@ -33,7 +34,7 @@
   <link rel="alternate" hreflang="x-default" href="https://smriti.mevalabs.in/test.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Mukta:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap" />
   <link rel="stylesheet" href="styles.css" />
   <script>document.documentElement.className = 'js';</script>
 </head>
@@ -86,30 +87,40 @@
       <h1 data-i18n="t.title">Help us test Smriti before launch</h1>
       <p class="doc-intro" data-i18n="t.intro">Smriti is in a closed test on Google Play. Join in three short steps, use it for a few minutes on a few days, and tell us what to fix. Setting up takes about two minutes.</p>
       <p class="t-need" data-i18n="t.need">You need an Android phone in India that is signed in to Google Play with a Gmail account.</p>
+      <p class="t-warn" data-i18n="t.warn">Important: use the exact same Gmail account in your browser as your phone’s Play Store (check the profile photo at the top-right).</p>
 
       <ol class="tsteps">
-        <li class="tstep">
+        <li class="tstep" data-tstep="1">
           <span class="tstep-n" aria-hidden="true">1</span>
-          <div>
-            <h2 data-i18n="t.s1t">Join the tester group</h2>
+          <div class="tstep-body">
+            <div class="tstep-head">
+              <h2 data-i18n="t.s1t">Join the tester group</h2>
+              <button type="button" class="tstep-done" aria-pressed="false" data-step="1" data-i18n="t.stepDone">Done</button>
+            </div>
             <p data-i18n="t.s1b">Use the same Google account that is signed in to the Play Store on your phone. Tap “Join group” and confirm. It can take a few minutes to start working.</p>
             <a class="btn btn-primary" href="https://groups.google.com/g/mevalabs-smriti-testers" target="_blank" rel="noopener" data-i18n="t.s1btn">Join the tester group</a>
           </div>
         </li>
-        <li class="tstep">
+        <li class="tstep" data-tstep="2">
           <span class="tstep-n" aria-hidden="true">2</span>
-          <div>
-            <h2 data-i18n="t.s2t">Become a tester</h2>
-            <p data-i18n="t.s2b">Open this on your Android phone, tap “Become a tester” and wait for it to confirm.</p>
+          <div class="tstep-body">
+            <div class="tstep-head">
+              <h2 data-i18n="t.s2t">Become a tester</h2>
+              <button type="button" class="tstep-done" aria-pressed="false" data-step="2" data-i18n="t.stepDone">Done</button>
+            </div>
+            <p data-i18n="t.s2b">Open this on your Android phone, tap “Become a tester” and wait for it to confirm. If Play Store says “Item not found”, wait 5–10 minutes after step 1 and retry.</p>
             <a class="btn btn-primary" href="https://play.google.com/apps/testing/in.mevalabs.smriti" target="_blank" rel="noopener" data-i18n="t.s2btn">Become a tester</a>
           </div>
         </li>
-        <li class="tstep">
+        <li class="tstep" data-tstep="3">
           <span class="tstep-n" aria-hidden="true">3</span>
-          <div>
-            <h2 data-i18n="t.s3t">Install from Google Play</h2>
+          <div class="tstep-body">
+            <div class="tstep-head">
+              <h2 data-i18n="t.s3t">Install from Google Play</h2>
+              <button type="button" class="tstep-done" aria-pressed="false" data-step="3" data-i18n="t.stepDone">Done</button>
+            </div>
             <p data-i18n="t.s3b">After step 2, open Smriti on Google Play and tap Install. Please keep it installed for 14 days.</p>
-            <a class="btn btn-soft" href="https://play.google.com/store/apps/details?id=in.mevalabs.smriti" target="_blank" rel="noopener" data-i18n="t.s3btn">Open on Google Play</a>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=in.mevalabs.smriti" target="_blank" rel="noopener" data-i18n="t.s3btn">Open on Google Play</a>
           </div>
         </li>
       </ol>

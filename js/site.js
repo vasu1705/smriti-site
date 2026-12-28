@@ -165,6 +165,8 @@
         var next = null;
         if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
         if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === 'Home') next = tabs[0];
+        if (e.key === 'End') next = tabs[tabs.length - 1];
         if (next) { e.preventDefault(); next.focus(); select(next); }
       });
       tab.tabIndex = tab.classList.contains('is-active') ? 0 : -1;
@@ -204,11 +206,85 @@
     });
   }
 
+  function initDemoCard() {
+    var card = document.getElementById('demo-card');
+    if (!card) return;
+    var opts = card.querySelectorAll('.spec-opt');
+    var layers = document.getElementById('demo-layers');
+    var feedback = document.getElementById('demo-feedback');
+    var revealBtn = document.getElementById('demo-reveal');
+    var resetBtn = document.getElementById('demo-reset');
+    var answered = false;
+
+    if (layers) layers.hidden = true;
+
+    function showResult(pickedBtn) {
+      answered = true;
+      opts.forEach(function (btn) {
+        var isRight = btn.getAttribute('data-correct') === 'true';
+        btn.disabled = true;
+        btn.classList.remove('is-right', 'is-wrong', 'is-muted');
+        if (isRight) btn.classList.add('is-right');
+        else if (btn === pickedBtn) btn.classList.add('is-wrong');
+        else btn.classList.add('is-muted');
+      });
+      if (feedback) {
+        if (pickedBtn) {
+          var ok = pickedBtn.getAttribute('data-correct') === 'true';
+          feedback.setAttribute('data-i18n', ok ? 'why.resRight' : 'why.resWrong');
+          feedback.textContent = t(ok ? 'why.resRight' : 'why.resWrong');
+          feedback.className = 'spec-feedback ' + (ok ? 'is-right' : 'is-wrong');
+          feedback.hidden = false;
+        } else {
+          feedback.hidden = true;
+        }
+      }
+      if (layers) layers.hidden = false;
+      if (revealBtn) revealBtn.hidden = true;
+      if (resetBtn) resetBtn.hidden = false;
+    }
+
+    function reset() {
+      answered = false;
+      opts.forEach(function (btn) {
+        btn.disabled = false;
+        btn.classList.remove('is-right', 'is-wrong', 'is-muted');
+      });
+      if (feedback) feedback.hidden = true;
+      if (layers) layers.hidden = true;
+      if (revealBtn) revealBtn.hidden = false;
+      if (resetBtn) resetBtn.hidden = true;
+    }
+
+    opts.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (!answered) showResult(btn);
+      });
+    });
+    if (revealBtn) revealBtn.addEventListener('click', function () { showResult(null); });
+    if (resetBtn) resetBtn.addEventListener('click', reset);
+  }
+
+  function initTestChecklist() {
+    var btns = document.querySelectorAll('.tstep-done[data-step]');
+    if (!btns.length) return;
+    btns.forEach(function (btn) {
+      var stepEl = btn.closest('.tstep');
+      btn.addEventListener('click', function () {
+        var done = btn.getAttribute('aria-pressed') !== 'true';
+        btn.setAttribute('aria-pressed', done ? 'true' : 'false');
+        if (stepEl) stepEl.classList.toggle('is-done', done);
+      });
+    });
+  }
+
   function boot() {
     initDisabledLinks();
     initLang();
     initMenu();
     initShowcase();
+    initDemoCard();
+    initTestChecklist();
     initReveal();
   }
 
