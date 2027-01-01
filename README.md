@@ -1,23 +1,24 @@
 # Smriti product site (`smriti.mevalabs.in`)
 
-Static site, no build step, made for GitHub Pages.
+Static site made for GitHub Pages. No build step except `build_hi.py`, which generates the Hindi pages.
 
 ```text
 smriti_site/
 ├── index.html      Home page
 ├── privacy.html    Privacy policy (this URL goes into Play Console)
 ├── test.html       Join the early-access test
-├── hi/             GENERATED Hindi pages (run build_hi.py, never edit by hand)
-├── build_hi.py     Generates hi/ from the English pages and js/lang.js
+├── hi/             GENERATED: index.html and test.html in Hindi (never edit by hand)
+├── build_hi.py     Generates hi/ from the English pages and js/lang.js (needs Python and Node)
 ├── 404.html, robots.txt, sitemap.xml, favicon.ico
-├── styles.css      All styling (light by default, dark follows the system)
+├── styles.css      All styling (light theme only)
 ├── js/
 │   ├── lang.js     ALL copy, English and Hindi. Edit text here.
 │   └── site.js     Language switch, mobile menu, gallery arrows, reveal
 ├── images/
-│   ├── shot-*.webp App screens captured from the real app (393x851, 3x)
+│   ├── shot-*.webp       App screens captured from the real app
 │   ├── smriti-icon.svg
-│   └── og.png      Link-preview image
+│   ├── favicon-48.png, favicon-96.png, favicon-192.png, apple-touch-icon.png
+│   └── og.png            Link-preview image
 ├── CNAME           smriti.mevalabs.in
 └── README.md
 ```
@@ -35,8 +36,13 @@ python tool/capture_shots.py <web dir> <out dir>
 ```
 Then convert the PNGs to 600px-wide `.webp` and replace the files in `images/`.
 
-## When the app is live on Google Play
-Replace both `href="#" aria-disabled="true"` buttons in `index.html` with the Play Store URL, remove `aria-disabled`, and change the button text in `js/lang.js` (`hero.cta`, `cta.btn`) from "Coming soon on Google Play" to "Get it on Google Play".
+## Google Play links
+The buttons on `index.html` go to `test.html`, which walks a tester through the closed test: join the Google
+Group, become a tester, install from Google Play.
+
+When the app is public on Google Play, point those buttons at
+`https://play.google.com/store/apps/details?id=in.mevalabs.smriti`, change their text in `js/lang.js` (both
+languages), decide what happens to `test.html` and its `sitemap.xml` entry, and run `build_hi.py`.
 
 ## Deploy to GitHub Pages
 1. Push this folder to a GitHub repository (root of `main`).
