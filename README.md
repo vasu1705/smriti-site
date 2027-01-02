@@ -6,6 +6,7 @@ Static site made for GitHub Pages. No build step except `build_hi.py`, which gen
 smriti_site/
 ├── index.html      Home page
 ├── privacy.html    Privacy policy (this URL goes into Play Console)
+├── terms.html      Terms of use and refunds (linked from the app)
 ├── test.html       Join the early-access test
 ├── hi/             GENERATED: index.html and test.html in Hindi (never edit by hand)
 ├── build_hi.py     Generates hi/ from the English pages and js/lang.js (needs Python and Node)

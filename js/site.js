@@ -50,7 +50,7 @@
     });
 
     var page = document.body.getAttribute('data-page');
-    var pre = page === 'privacy' ? 'meta.priv' : page === 'test' ? 'meta.test' : 'meta.';
+    var pre = page === 'privacy' ? 'meta.priv' : page === 'test' ? 'meta.test' : page === 'terms' ? 'meta.terms' : 'meta.';
     document.title = t(pre === 'meta.' ? 'meta.title' : pre + 'Title');
     var desc = t(pre === 'meta.' ? 'meta.desc' : pre + 'Desc');
     ['meta[name="description"]', 'meta[property="og:description"]'].forEach(function (s) {
